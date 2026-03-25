@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text=""
+                android:textColor="@color/text_primary"
+                android:fontFamily="@font/lobster_regular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total"
+                android:textColor="@color/text_primary"
+                android:layout_marginEnd="24dp"
+                android:fontFamily="@font/lobster_regular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Goal"
+                android:textColor="@color/text_primary"
+                android:layout_marginEnd="24dp"
+                android:fontFamily="@font/lobster_regular"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Left"
+                android:textColor="@color/text_primary"
+                android:fontFamily="@font/lobster_regular"/>
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/card_dark"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            android:layout_marginTop="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Protein -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Protein"
+                            android:textColor="@color/text_primary"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/proteinTotal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="@color/text_primary"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/proteinGoal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="140"
+                            android:textColor="@color/progress_blue"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/proteinLeft"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="140 g"
+                            android:textColor="@color/text_secondary"
+                            android:fontFamily="@font/lobster_regular"/>
+                    </LinearLayout>
+
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/proteinProgress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:progress="0"
+                        app:trackCornerRadius="4dp"
+                        app:trackThickness="4dp"
+                        app:trackColor="@color/progress_background"
+                        app:indicatorColor="@color/progress_blue"/>
+                </LinearLayout>
+
+                <!-- Carbohydrates -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Carbohydrates"
+                            android:textColor="@color/text_primary"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/carbsTotal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="@color/text_primary"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/carbsGoal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="349"
+                            android:textColor="@color/progress_blue"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/carbsLeft"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="349 g"
+                            android:textColor="@color/text_secondary"
+                            android:fontFamily="@font/lobster_regular"/>
+                    </LinearLayout>
+
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/carbsProgress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:progress="0"
+                        app:trackCornerRadius="4dp"
+                        app:trackThickness="4dp"
+                        app:trackColor="@color/progress_background"
+                        app:indicatorColor="@color/progress_blue"/>
+                </LinearLayout>
+
+                <!-- Fat -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Fat"
+                            android:textColor="@color/text_primary"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/fatTotal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="@color/text_primary"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/fatGoal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="93"
+                            android:textColor="@color/progress_blue"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/fatLeft"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="93 g"
+                            android:textColor="@color/text_secondary"
+                            android:fontFamily="@font/lobster_regular"/>
+                    </LinearLayout>
+
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/fatProgress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:progress="0"
+                        app:trackCornerRadius="4dp"
+                        app:trackThickness="4dp"
+                        app:trackColor="@color/progress_background"
+                        app:indicatorColor="@color/progress_blue"/>
+                </LinearLayout>
+
+                <!-- Fiber -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Fiber"
+                            android:textColor="@color/text_primary"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/fiberTotal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="@color/text_primary"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/fiberGoal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="38"
+                            android:textColor="@color/progress_blue"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/fiberLeft"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="38 g"
+                            android:textColor="@color/text_secondary"
+                            android:fontFamily="@font/lobster_regular"/>
+                    </LinearLayout>
+
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/fiberProgress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:progress="0"
+                        app:trackCornerRadius="4dp"
+                        app:trackThickness="4dp"
+                        app:trackColor="@color/progress_background"
+                        app:indicatorColor="@color/progress_blue"/>
+                </LinearLayout>
+
+                <!-- Sugar -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Sugar"
+                            android:textColor="@color/text_primary"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/sugarTotal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="@color/text_primary"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/sugarGoal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="105"
+                            android:textColor="@color/progress_blue"
+                            android:layout_marginEnd="24dp"
+                            android:fontFamily="@font/lobster_regular"/>
+
+                        <TextView
+                            android:id="@+id/sugarLeft"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="105 g"
+                            android:textColor="@color/text_secondary"
+                            android:fontFamily="@font/lobster_regular"/>
+                    </LinearLayout>
+
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/sugarProgress"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:progress="0"
+                        app:trackCornerRadius="4dp"
+                        app:trackThickness="4dp"
+                        app:trackColor="@color/progress_background"
+                        app:indicatorColor="@color/progress_blue"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView> 

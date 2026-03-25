@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#222222"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+
+    <ImageView
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@drawable/panda"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Heading -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="How many days in a week do you workout?"
+        android:textSize="20sp"
+        android:textColor="@android:color/white"
+        android:fontFamily="@font/lobster_regular"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:paddingTop="16dp"
+        android:paddingBottom="24dp"/>
+
+    <!-- Workout Checkboxes -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="3"
+        android:layout_gravity="center">
+
+        <CheckBox android:layout_gravity="center" android:id="@+id/day1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1 day" android:fontFamily="@font/lobster_regular" android:textColor="@android:color/white"            android:layout_marginBottom="16dp" android:layout_marginLeft="16dp" />
+        <CheckBox android:layout_gravity="center" android:id="@+id/day2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2 days" android:fontFamily="@font/lobster_regular" android:textColor="@android:color/white"            android:layout_marginBottom="16dp" android:layout_marginLeft="40dp"/>
+        <CheckBox android:layout_gravity="center" android:id="@+id/day3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3 days" android:fontFamily="@font/lobster_regular" android:textColor="@android:color/white"            android:layout_marginBottom="16dp" android:layout_marginLeft="40dp"/>
+        <CheckBox android:layout_gravity="center" android:id="@+id/day4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4 days" android:fontFamily="@font/lobster_regular" android:textColor="@android:color/white"            android:layout_marginBottom="16dp" android:layout_marginLeft="16dp"/>
+        <CheckBox android:layout_gravity="center" android:id="@+id/day5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5 days" android:fontFamily="@font/lobster_regular" android:textColor="@android:color/white"            android:layout_marginBottom="16dp" android:layout_marginLeft="40dp"/>
+        <CheckBox android:layout_gravity="center" android:id="@+id/day6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="6 days" android:fontFamily="@font/lobster_regular" android:textColor="@android:color/white"            android:layout_marginBottom="16dp" android:layout_marginLeft="40dp"/>
+        <CheckBox android:layout_gravity="center" android:id="@+id/day7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="7 days" android:fontFamily="@font/lobster_regular" android:textColor="@android:color/white"            android:layout_marginBottom="16dp" android:layout_marginLeft="16dp"/>
+        <CheckBox android:layout_gravity="center" android:id="@+id/day0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 days" android:fontFamily="@font/lobster_regular" android:textColor="@android:color/white"            android:layout_marginBottom="16dp" android:layout_marginLeft="40dp"/>
+    </GridLayout>
+
+    <!-- Next Button -->
+    <Button
+        android:id="@+id/nextButton"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Next"
+        android:textSize="18sp"
+        android:backgroundTint="@android:color/black"
+        android:textColor="@android:color/white"
+        android:fontFamily="@font/lobster_regular"
+        android:layout_marginTop="24dp"/>
+
+</LinearLayout>

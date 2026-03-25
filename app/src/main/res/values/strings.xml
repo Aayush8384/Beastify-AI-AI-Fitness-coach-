@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Beastify AI</string>
+    
+    <!-- Menu Activity Strings -->
+    <string name="track_your_diet">Track Your Diet</string>
+    <string name="diet_description">Monitor your calorie intake and maintain a balanced diet.</string>
+    <string name="exercise">Exercise</string>
+    <string name="exercise_description">Get personalized workout plans and track your progress.</string>
+    <string name="ai_coach">AI Coach</string>
+    <string name="ai_coach_description">Experience personalized coaching with AI-driven insights.</string>
+    <string name="select">Select</string>
+</resources>

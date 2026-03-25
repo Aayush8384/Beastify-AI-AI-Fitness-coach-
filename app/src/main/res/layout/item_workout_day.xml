@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardBackgroundColor="@color/card_dark"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/workoutDayTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Day 1"
+            android:textColor="@color/accent_orange"
+            android:textSize="18sp"
+            android:fontFamily="@font/lobster_regular"/>
+
+        <TextView
+            android:id="@+id/workoutDaySubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="🏋️‍♂️ Chest + Triceps"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:fontFamily="@font/lobster_regular"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/workoutDayDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bench Press 4x8-12\nIncline DB Press 3x10\nTricep Pushdowns 3x12"
+            android:textColor="@color/text_secondary"
+            android:lineSpacingExtra="4dp"
+            android:fontFamily="@font/lobster_regular"/>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView> 
